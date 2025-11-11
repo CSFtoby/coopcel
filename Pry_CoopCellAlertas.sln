@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pry_CoopCellAlertas", "Pry_CoopCellAlertas\Pry_CoopCellAlertas.csproj", "{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pry_CoopCellModel", "Pry_CoopCellModel\Pry_CoopCellModel.csproj", "{9FA413C7-0AC4-42AA-B110-EB399E216E79}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Debug|x86.ActiveCfg = Debug|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Debug|x86.Build.0 = Debug|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Release|Any CPU.ActiveCfg = Release|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Release|Mixed Platforms.Build.0 = Release|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Release|x86.ActiveCfg = Release|x86
+		{BC9D058A-EDDF-40AE-BE69-289A9396FFAA}.Release|x86.Build.0 = Release|x86
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{9FA413C7-0AC4-42AA-B110-EB399E216E79}.Release|x86.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

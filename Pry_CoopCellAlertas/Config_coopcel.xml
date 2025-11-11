@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<CCL_Config>  
+  <usuarioOracle>ccl</usuarioOracle>
+  <contrasenaOracle>bzzyu0BV7ew0kQ+r0tMxdo6UhCU0ALlJl+/0lhRpl3c=</contrasenaOracle>
+  <Usuarioccl>lsf</Usuarioccl>
+  <passccl>LZcTxnFUZCcNZ2llGtbhaQu0y6FreqUdX559B1OnfKY=</passccl>
+  <ServiceName>devcsf</ServiceName>  
+  <UrlWebservices>http://10.131.200.2/playsms/index.php</UrlWebservices>
+  <IpWebServices>10.131.200.2</IpWebServices>  
+</CCL_Config>
